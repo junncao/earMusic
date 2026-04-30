@@ -1,0 +1,166 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="app.sonar.eartraining"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:5:5-71
+11-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:5:22-68
+12    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+12-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:6:5-80
+12-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:6:22-77
+13    <uses-permission android:name="android.permission.VIBRATE" />
+13-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:7:5-66
+13-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:7:22-63
+14
+15    <uses-feature
+15-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:9:5-11:36
+16        android:name="android.hardware.microphone"
+16-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:10:9-51
+17        android:required="false" />
+17-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:11:9-33
+18
+19    <permission
+19-->[androidx.core:core:1.18.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/551e01b0b88def5953139a6798f95ccb/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+20        android:name="app.sonar.eartraining.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.18.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/551e01b0b88def5953139a6798f95ccb/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.18.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/551e01b0b88def5953139a6798f95ccb/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="app.sonar.eartraining.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.18.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/551e01b0b88def5953139a6798f95ccb/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.18.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/551e01b0b88def5953139a6798f95ccb/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:13:5-33:19
+26        android:name="app.sonar.eartraining.SonarApp"
+26-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:14:9-33
+27        android:allowBackup="true"
+27-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:15:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.18.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/551e01b0b88def5953139a6798f95ccb/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+30-->INJECTED
+31        android:icon="@mipmap/ic_launcher"
+31-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:16:9-43
+32        android:label="@string/app_name"
+32-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:17:9-41
+33        android:roundIcon="@mipmap/ic_launcher_round"
+33-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:18:9-54
+34        android:supportsRtl="true"
+34-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:19:9-35
+35        android:theme="@style/Theme.Sonar" >
+35-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:20:9-43
+36        <activity
+36-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:23:9-32:20
+37            android:name="app.sonar.eartraining.MainActivity"
+37-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:24:13-41
+38            android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+38-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:26:13-81
+39            android:exported="true"
+39-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:25:13-36
+40            android:theme="@style/Theme.Sonar" >
+40-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:27:13-47
+41            <intent-filter>
+41-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:28:13-31:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:29:17-69
+42-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:29:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:30:17-77
+44-->/Users/bytedance/earMusic/app/src/main/AndroidManifest.xml:30:27-74
+45            </intent-filter>
+46        </activity>
+47        <activity
+47-->[androidx.compose.ui:ui-tooling-android:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/fda32da969b65e01c647288d44408e83/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+48            android:name="androidx.compose.ui.tooling.PreviewActivity"
+48-->[androidx.compose.ui:ui-tooling-android:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/fda32da969b65e01c647288d44408e83/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+49            android:exported="true" />
+49-->[androidx.compose.ui:ui-tooling-android:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/fda32da969b65e01c647288d44408e83/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+50        <activity
+50-->[androidx.compose.ui:ui-test-manifest:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f23cae4c2d713b076d64ba14e9ec7741/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:23:9-26:79
+51            android:name="androidx.activity.ComponentActivity"
+51-->[androidx.compose.ui:ui-test-manifest:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f23cae4c2d713b076d64ba14e9ec7741/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:24:13-63
+52            android:exported="true"
+52-->[androidx.compose.ui:ui-test-manifest:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f23cae4c2d713b076d64ba14e9ec7741/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:25:13-36
+53            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+53-->[androidx.compose.ui:ui-test-manifest:1.9.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f23cae4c2d713b076d64ba14e9ec7741/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:26:13-76
+54
+55        <provider
+55-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+56            android:name="androidx.startup.InitializationProvider"
+56-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+57            android:authorities="app.sonar.eartraining.androidx-startup"
+57-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+58            android:exported="false" >
+58-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+59            <meta-data
+59-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+60-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+61                android:value="androidx.startup" />
+61-->[androidx.emoji2:emoji2:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/f02a9f203a986602d9853b6231cb6b56/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+62            <meta-data
+62-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/23a4f7d7c8f0374943eb685d9c551b6b/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+63-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/23a4f7d7c8f0374943eb685d9c551b6b/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+64                android:value="androidx.startup" />
+64-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/23a4f7d7c8f0374943eb685d9c551b6b/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+66-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+67                android:value="androidx.startup" />
+67-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+68        </provider>
+69
+70        <receiver
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+71            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+72            android:directBootAware="false"
+72-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+73            android:enabled="true"
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+74            android:exported="true"
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+75            android:permission="android.permission.DUMP" >
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+76            <intent-filter>
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+77                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+77-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+78            </intent-filter>
+79            <intent-filter>
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+80                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+81            </intent-filter>
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+83                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+86                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/bytedance/.gradle/caches/9.3.1/transforms/e4712c206812a0cce83e449a17a11224/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+87            </intent-filter>
+88        </receiver>
+89    </application>
+90
+91</manifest>

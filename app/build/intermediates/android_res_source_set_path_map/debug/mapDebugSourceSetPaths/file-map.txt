@@ -1,0 +1,6 @@
+app.sonar.eartraining.app-updated_navigation_xml-0 /Users/bytedance/earMusic/app/build/generated/updated_navigation_xml/debug
+app.sonar.eartraining.app-packageDebugResources-1 /Users/bytedance/earMusic/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+app.sonar.eartraining.app-packageDebugResources-2 /Users/bytedance/earMusic/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+app.sonar.eartraining.app-debug-3 /Users/bytedance/earMusic/app/build/intermediates/merged_res/debug/mergeDebugResources
+app.sonar.eartraining.app-debug-4 /Users/bytedance/earMusic/app/src/debug/res
+app.sonar.eartraining.app-main-5 /Users/bytedance/earMusic/app/src/main/res

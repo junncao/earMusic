@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="app.sonar.eartraining.domain.scoring.MelodyScorerTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-04-30T06:05:36.910Z" hostname="JR31M642XW" time="0.017">
+  <properties/>
+  <testcase name="inverted melody flips contour" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.006"/>
+  <testcase name="length mismatch is penalised" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.003"/>
+  <testcase name="verdict surfaces the right framing for shape-correct, key-wrong" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.0"/>
+  <testcase name="weights bias the final score appropriately" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.0"/>
+  <testcase name="transposing the melody preserves shape and interval scores" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.0"/>
+  <testcase name="identical melodies score 100 across all axes" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.0"/>
+  <testcase name="levenshtein on ints works as expected" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.007"/>
+  <testcase name="verdict flags inverted contour" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.0"/>
+  <testcase name="single semitone shift on one note keeps shape but dings pitch slightly" classname="app.sonar.eartraining.domain.scoring.MelodyScorerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
